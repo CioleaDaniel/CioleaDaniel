@@ -1,47 +1,58 @@
-# Hi, I'm Daniel Ciolea 👋
+# Hi, I'm Daniel! 👋
 
-### Electronics Engineering Student | Microelectronics | Hardware Design
+### Electronics Engineering Student | VLSI & Microelectronics | FPGA & Embedded Systems
 
-I'm a third-year Electronics Engineering student at the **Technical University of Cluj-Napoca (TUCN)**, specializing in **Microelectronics, Optoelectronics and Nanotechnologies (MON)**.
+I'm a third-year Electronics, Telecommunications and Information Technology student at the Technical University of Cluj-Napoca (UTCN), specializing in Microelectronics, Optoelectronics and Nanoelectronics.
 
-I'm interested in analog and digital electronics, integrated circuit design, semiconductor technologies and hardware development. My particular interest is in Analog and Mixed-Signal IC Design.
+I'm interested in semiconductor technologies, integrated circuit design, digital systems and embedded electronics. I enjoy working on practical engineering projects that combine hardware, circuit design and problem-solving.
 
-### 🛠️ Technical Skills
+### 🏆 Highlights
 
-- **Hardware Description Languages:** VHDL, Verilog
-- **Programming:** C, C++
-- **Engineering & Simulation Tools:** MATLAB, OrCAD, LTspice, Xilinx Vivado
-- **Areas of Interest:** Analog Electronics, Digital Electronics, Microelectronics, FPGA Design, Signal Processing
+- **NASA Space Apps Challenge 2026** – Galactic Problem Solver
+- Developed ASTRA, an Astronaut Health Monitoring System prototype, as part of a five-person team.
 
-### 📂 Academic Projects
+### 🔧 Technical Interests
 
-**Audio Amplifier Design – OrCAD**
-- Analog circuit design and simulation.
+- VLSI and CMOS Circuit Design
+- Analog Integrated Circuit Design
+- FPGA and Digital Design
+- Embedded Systems and IoT
+- Semiconductor Technologies
 
-**Digital Safe with Access Logging – VHDL / FPGA**
-- Collaborative digital system development using VHDL and Xilinx Vivado.
+### 💻 Tools & Technologies
 
-**Band-Pass Filter Analysis GUI – MATLAB**
-- Development of a graphical interface for band-pass filter analysis.
+**EDA & Circuit Design**
+- Cadence Virtuoso
+- OrCAD
+- LTspice
 
-### 🎓 Education
+**Digital Design**
+- Verilog
+- VHDL
+- Xilinx Vivado
 
-**Technical University of Cluj-Napoca**  
-BSc in Electronics, Telecommunications and Information Technology  
-Specialization: Microelectronics, Optoelectronics and Nanotechnologies  
-Expected graduation: 2028
+**Programming & Engineering**
+- MATLAB
+- C / C++
+- Arduino / ESP32
 
-### 📜 Certifications
+### 🚀 Selected Projects
 
-- Cambridge English: Advanced (CAE) – Grade A, CEFR C2
-- Electronics Course powered by Analog Devices
-- Explore Electronics with Multisim
+| Project | Technologies | Status |
+|---|---|---|
+| ASTRA – Astronaut Health Monitoring System | ESP32, MAX30102, ICM-20948 | Hackathon prototype |
+| LDO Circuit Design | Cadence Virtuoso, CMOS | In progress |
+| Digital Safe | VHDL, Vivado | Academic project |
+| Audio Amplifier Design | OrCAD | Academic project |
+| Band-Pass Filter Analysis GUI | MATLAB | Academic project |
 
-### 📫 Contact
+*Individual contributions, technical documentation and implementation details will be added to each project repository.*
 
-- **Email:** daniel.ciolea25@gmail.com
-- **LinkedIn:** [Daniel Ciolea](https://www.linkedin.com/in/daniel-madalin-ciolea-27413639a/)
+### 📫 Connect with me
+
+- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/daniel-madalin-ciolea-27413639a/)
+- GitHub: [@CioleaDaniel](https://github.com/CioleaDaniel)
 
 ---
 
-*Currently looking to develop my engineering skills through practical projects and internship opportunities.*
+*Always learning, building and exploring electronics.*
