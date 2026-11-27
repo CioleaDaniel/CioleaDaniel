@@ -1,3 +1,13 @@
+<p align="center">
+  <a href="https://cioleadaniel.github.io"><img src="assets/die.svg" alt="Daniel Ciolea — portfolio drawn as a silicon die" width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="https://cioleadaniel.github.io"><b>▶ Explore the interactive chip</b></a> ·
+  <a href="https://github.com/CioleaDaniel/orcad-audio-amplifier">Audio Power Amp</a> ·
+  <a href="https://www.linkedin.com/in/daniel-madalin-ciolea-27413639a/">LinkedIn</a>
+</p>
+
 # Hi, I'm Daniel! 👋
 
 ### Electronics Engineering Student | VLSI & Microelectronics | FPGA & Embedded Systems

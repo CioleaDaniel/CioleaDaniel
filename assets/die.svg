@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="Daniel Ciolea — portfolio drawn as a silicon die">
+<style>
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  .t{fill:#e9e4d4;font-size:13px;font-weight:700;letter-spacing:.06em}
+  .s{fill:#9aa3b5;font-size:10.5px;letter-spacing:.04em}
+  .tag{font-size:9px;letter-spacing:.12em;font-weight:700}
+  .pulse{stroke-dasharray:6 60;animation:flow 3.2s linear infinite}
+  .p2{animation-delay:-1.1s}.p3{animation-delay:-2.2s}.p4{animation-duration:4.4s}
+  @keyframes flow{to{stroke-dashoffset:-132}}
+  .blink{animation:blink 2.4s ease-in-out infinite}
+  .b2{animation-delay:-.8s}.b3{animation-delay:-1.6s}
+  @keyframes blink{0%,100%{opacity:.25}50%{opacity:1}}
+  .scan{animation:scan 6s linear infinite}
+  @keyframes scan{from{transform:translateY(-40px)}to{transform:translateY(560px)}}
+  @media (prefers-reduced-motion:reduce){.pulse,.blink,.scan{animation:none}}
+</style>
+<defs>
+  <pattern id="grid" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M8 0H0V8" fill="none" stroke="#1a2236" stroke-width=".6"/></pattern>
+  <pattern id="sram" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#3b2f6b"/></pattern>
+  <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" stroke="#2a3550" stroke-width="1.4"/></pattern>
+  <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".07"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".04"/></linearGradient>
+  <linearGradient id="scanG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ee0c3" stop-opacity="0"/><stop offset=".5" stop-color="#7ee0c3" stop-opacity=".10"/><stop offset="1" stop-color="#7ee0c3" stop-opacity="0"/></linearGradient>
+  <clipPath id="dieClip"><rect x="40" y="30" width="880" height="500" rx="6"/></clipPath>
+</defs>
+
+<rect width="960" height="560" fill="#070a12"/>
+<!-- die -->
+<rect x="40" y="30" width="880" height="500" rx="6" fill="#0d1322"/>
+<rect x="40" y="30" width="880" height="500" rx="6" fill="url(#grid)"/>
+<!-- seal ring -->
+<rect x="52" y="42" width="856" height="476" rx="3" fill="none" stroke="#b8893a" stroke-width="2.5" opacity=".75"/>
+<rect x="58" y="48" width="844" height="464" rx="2" fill="none" stroke="#b8893a" stroke-width=".8" opacity=".4"/>
+
+<!-- bond pads -->
+<g fill="#c99a45" opacity=".85">
+  <g id="padsH"><rect x="96" y="56" width="18" height="18"/><rect x="146" y="56" width="18" height="18"/><rect x="196" y="56" width="18" height="18"/><rect x="246" y="56" width="18" height="18"/><rect x="296" y="56" width="18" height="18"/><rect x="346" y="56" width="18" height="18"/><rect x="396" y="56" width="18" height="18"/><rect x="446" y="56" width="18" height="18"/><rect x="496" y="56" width="18" height="18"/><rect x="546" y="56" width="18" height="18"/><rect x="596" y="56" width="18" height="18"/><rect x="646" y="56" width="18" height="18"/><rect x="696" y="56" width="18" height="18"/><rect x="746" y="56" width="18" height="18"/><rect x="796" y="56" width="18" height="18"/><rect x="846" y="56" width="18" height="18"/></g>
+  <use href="#padsH" y="430"/>
+  <g id="padsV"><rect x="66" y="110" width="18" height="18"/><rect x="66" y="160" width="18" height="18"/><rect x="66" y="210" width="18" height="18"/><rect x="66" y="260" width="18" height="18"/><rect x="66" y="310" width="18" height="18"/><rect x="66" y="360" width="18" height="18"/><rect x="66" y="410" width="18" height="18"/></g>
+  <use href="#padsV" x="810"/>
+</g>
+
+<!-- routing (metal) -->
+<g fill="none" stroke="#7a5a26" stroke-width="2" opacity=".7">
+  <path id="r1" d="M310 220 H250 V150 H190"/>
+  <path id="r2" d="M650 220 H710 V150 H770"/>
+  <path id="r3" d="M310 330 H250 V400 H190"/>
+  <path id="r4" d="M650 330 H710 V400 H770"/>
+  <path id="r5" d="M480 210 V150"/>
+  <path id="r6" d="M480 340 V400"/>
+  <path id="r7" d="M155 74 V96"/><path id="r8" d="M255 74 V96"/>
+  <path id="r9" d="M705 74 V96"/><path id="r10" d="M805 74 V96"/>
+  <path id="r11" d="M84 169 H100"/><path id="r12" d="M84 419 H100"/>
+  <path id="r13" d="M876 169 H860"/><path id="r14" d="M876 419 H860"/>
+  <path id="r15" d="M205 456 V486"/><path id="r16" d="M755 456 V486"/>
+  <path id="r17" d="M480 74 V96"/><path id="r18" d="M480 456 V486"/>
+</g>
+<g fill="none" stroke="#7ee0c3" stroke-width="2.4" stroke-linecap="round">
+  <use href="#r1" class="pulse"/><use href="#r2" class="pulse p2"/>
+  <use href="#r3" class="pulse p3"/><use href="#r4" class="pulse p4"/>
+  <use href="#r5" class="pulse p2"/><use href="#r6" class="pulse p3"/>
+  </g>
+<g fill="none" stroke="#f3c969" stroke-width="2" opacity=".9" style="stroke-dasharray:3 9">
+  <use href="#r7" class="pulse"/><use href="#r10" class="pulse p2"/><use href="#r11" class="pulse p3"/><use href="#r14" class="pulse"/><use href="#r15" class="pulse p2"/><use href="#r17" class="pulse p3"/>
+</g>
+
+<!-- CORE -->
+<g>
+  <rect x="310" y="210" width="340" height="130" rx="4" fill="#141b2e" stroke="#d4a64a" stroke-width="1.6"/>
+  <rect x="318" y="218" width="324" height="114" rx="2" fill="url(#hatch)" opacity=".35"/>
+  <text x="480" y="252" text-anchor="middle" class="mono" style="fill:#f3e7c4;font-size:22px;font-weight:800;letter-spacing:.12em">DANIEL CIOLEA</text>
+  <text x="480" y="276" text-anchor="middle" class="mono s">ELECTRONICS · MICROELECTRONICS (MON) · UTCN</text>
+  <text x="480" y="300" text-anchor="middle" class="mono s" style="fill:#7ee0c3">ANALOG IC · FPGA · EMBEDDED</text>
+  <text x="326" y="330" class="mono tag" style="fill:#d4a64a">CORE_0</text>
+  <circle cx="632" cy="326" r="3.5" fill="#7ee0c3" class="blink"/>
+</g>
+
+<!-- ANALOG: audio amp (published) -->
+<g>
+  <rect x="100" y="96" width="250" height="100" rx="4" fill="#0f2a2a" stroke="#38c5a0" stroke-width="1.4"/>
+  <path d="M116 170 l8 -10 l8 10 l8 -10 l8 10 l8 -10" fill="none" stroke="#38c5a0" stroke-width="1.2" opacity=".6"/>
+  <text x="116" y="118" class="mono tag" style="fill:#38c5a0">ANALOG · PUBLISHED</text>
+  <text x="116" y="140" class="mono t">AUDIO POWER AMP</text>
+  <text x="116" y="157" class="mono s">OrCAD · PSpice · ~14 W / 6 Ω</text>
+  <circle cx="334" cy="112" r="3.5" fill="#38c5a0" class="blink"/>
+</g>
+
+<!-- PMU: LDO -->
+<g>
+  <rect x="610" y="96" width="250" height="100" rx="4" fill="#2a2210" stroke="#e0a83a" stroke-width="1.4"/>
+  <text x="626" y="118" class="mono tag" style="fill:#e0a83a">PMU · IN PROGRESS</text>
+  <text x="626" y="140" class="mono t">LDO REGULATOR</text>
+  <text x="626" y="157" class="mono s">Cadence Virtuoso · CMOS</text>
+  <rect x="626" y="170" width="150" height="6" fill="#3a2f15"/><rect x="626" y="170" width="70" height="6" fill="#e0a83a"/>
+  <circle cx="844" cy="112" r="3.5" fill="#e0a83a" class="blink b2"/>
+</g>
+
+<!-- RF/IO: ASTRA -->
+<g>
+  <rect x="100" y="356" width="250" height="100" rx="4" fill="#10261a" stroke="#6bd46b" stroke-width="1.4"/>
+  <text x="116" y="378" class="mono tag" style="fill:#6bd46b">SENSOR IO · NASA SPACE APPS '26</text>
+  <text x="116" y="400" class="mono t">ASTRA</text>
+  <text x="116" y="417" class="mono s">Astronaut health monitor · ESP32</text>
+  <text x="116" y="433" class="mono s">MAX30102 · ICM-20948</text>
+  <circle cx="334" cy="372" r="3.5" fill="#6bd46b" class="blink b3"/>
+</g>
+
+<!-- LOGIC: digital safe -->
+<g>
+  <rect x="610" y="356" width="250" height="100" rx="4" fill="#1c1636" stroke="#9b7bff" stroke-width="1.4"/>
+  <rect x="770" y="404" width="76" height="40" fill="url(#sram)" opacity=".9"/>
+  <text x="626" y="378" class="mono tag" style="fill:#9b7bff">FPGA LOGIC</text>
+  <text x="626" y="400" class="mono t">DIGITAL SAFE</text>
+  <text x="626" y="417" class="mono s">VHDL · Xilinx Vivado</text>
+  <circle cx="844" cy="372" r="3.5" fill="#9b7bff" class="blink"/>
+</g>
+
+<!-- DSP: band-pass (top center) -->
+<g>
+  <rect x="400" y="96" width="160" height="54" rx="4" fill="#16213a" stroke="#5fa8ff" stroke-width="1.2"/>
+  <text x="412" y="115" class="mono tag" style="fill:#5fa8ff">DSP</text>
+  <text x="412" y="133" class="mono" style="fill:#e9e4d4;font-size:11.5px;font-weight:700">BAND-PASS GUI</text>
+  <text x="412" y="145" class="mono" style="fill:#9aa3b5;font-size:9px">MATLAB</text>
+</g>
+
+<!-- SKILLS block (bottom center, SRAM-like) -->
+<g>
+  <rect x="400" y="400" width="160" height="56" rx="4" fill="#141b2e" stroke="#c87533" stroke-width="1.2"/>
+  <text x="412" y="418" class="mono tag" style="fill:#c87533">TOOLCHAIN</text>
+  <text x="412" y="434" class="mono" style="fill:#e9e4d4;font-size:9.5px">Virtuoso · OrCAD · LTspice</text>
+  <text x="412" y="447" class="mono" style="fill:#e9e4d4;font-size:9.5px">Vivado · Verilog · C/C++</text>
+</g>
+
+<g clip-path="url(#dieClip)"><rect class="scan" x="40" y="0" width="880" height="40" fill="url(#scanG)"/></g>
+<rect x="40" y="30" width="880" height="500" rx="6" fill="url(#sheen)"/>
+<text x="864" y="478" text-anchor="end" class="mono" style="fill:#b8893a;font-size:9px;letter-spacing:.2em;opacity:.8">DC-2026 · REV A</text>
+<text x="100" y="478" class="mono" style="fill:#b8893a;font-size:9px;letter-spacing:.2em;opacity:.8">CLUJ-NAPOCA · RO</text>
+</svg>
