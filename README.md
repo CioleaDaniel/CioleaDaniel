@@ -36,6 +36,16 @@ I'm interested in semiconductor technologies, integrated circuit design, digital
 - C / C++
 - Arduino / ESP32
 
+### ⭐ Featured Project — [Audio Power Amplifier](https://github.com/CioleaDaniel/orcad-audio-amplifier)
+
+<a href="https://github.com/CioleaDaniel/orcad-audio-amplifier"><img src="https://raw.githubusercontent.com/CioleaDaniel/orcad-audio-amplifier/main/images/schematic.png" alt="Audio amplifier schematic" width="720"></a>
+
+Three-stage audio power amplifier designed in **OrCAD Capture** and verified in **PSpice**: two OPA134 gain stages and a complementary class-AB output stage (BD135/BD136) on a 6 Ω load, ±18 V supply.
+
+- **≈ 14 W** into 6 Ω (12.97 V peak, 2.16 A peak in simulation)
+- **−3 dB band:** ≈ 95 Hz – 2.95 kHz
+- AC sweep, transient, per-stage gain and GBW analyses
+
 ### 🚀 Selected Projects
 
 | Project | Technologies | Status |
@@ -43,14 +53,14 @@ I'm interested in semiconductor technologies, integrated circuit design, digital
 | ASTRA – Astronaut Health Monitoring System | ESP32, MAX30102, ICM-20948 | Hackathon prototype |
 | LDO Circuit Design | Cadence Virtuoso, CMOS | In progress |
 | Digital Safe | VHDL, Vivado | Academic project |
-| Audio Amplifier Design | OrCAD | Academic project |
+| [Audio Power Amplifier](https://github.com/CioleaDaniel/orcad-audio-amplifier) | OrCAD Capture, PSpice | ✅ Published |
 | Band-Pass Filter Analysis GUI | MATLAB | Academic project |
 
 *Individual contributions, technical documentation and implementation details will be added to each project repository.*
 
 ### 📫 Connect with me
 
-- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/daniel-madalin-ciolea-27413639a/)
+- LinkedIn: [Daniel Ciolea](https://www.linkedin.com/in/daniel-madalin-ciolea-27413639a/)
 - GitHub: [@CioleaDaniel](https://github.com/CioleaDaniel)
 
 ---
