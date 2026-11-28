@@ -64,7 +64,6 @@ Three-stage audio power amplifier designed in **OrCAD Capture** and verified in 
 | LDO Circuit Design | Cadence Virtuoso, CMOS | In progress |
 | Digital Safe | VHDL, Vivado | Academic project |
 | [Audio Power Amplifier](https://github.com/CioleaDaniel/orcad-audio-amplifier) | OrCAD Capture, PSpice | ✅ Published |
-| Band-Pass Filter Analysis GUI | MATLAB | Academic project |
 
 *Individual contributions, technical documentation and implementation details will be added to each project repository.*
 

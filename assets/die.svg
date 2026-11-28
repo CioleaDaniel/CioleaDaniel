@@ -45,22 +45,21 @@
   <path id="r2" d="M650 220 H710 V150 H770"/>
   <path id="r3" d="M310 330 H250 V400 H190"/>
   <path id="r4" d="M650 330 H710 V400 H770"/>
-  <path id="r5" d="M480 210 V150"/>
   <path id="r6" d="M480 340 V400"/>
   <path id="r7" d="M155 74 V96"/><path id="r8" d="M255 74 V96"/>
   <path id="r9" d="M705 74 V96"/><path id="r10" d="M805 74 V96"/>
   <path id="r11" d="M84 169 H100"/><path id="r12" d="M84 419 H100"/>
   <path id="r13" d="M876 169 H860"/><path id="r14" d="M876 419 H860"/>
   <path id="r15" d="M205 456 V486"/><path id="r16" d="M755 456 V486"/>
-  <path id="r17" d="M480 74 V96"/><path id="r18" d="M480 456 V486"/>
+  <path id="r18" d="M480 456 V486"/>
 </g>
 <g fill="none" stroke="#7ee0c3" stroke-width="2.4" stroke-linecap="round">
   <use href="#r1" class="pulse"/><use href="#r2" class="pulse p2"/>
   <use href="#r3" class="pulse p3"/><use href="#r4" class="pulse p4"/>
-  <use href="#r5" class="pulse p2"/><use href="#r6" class="pulse p3"/>
+  <use href="#r6" class="pulse p3"/>
   </g>
 <g fill="none" stroke="#f3c969" stroke-width="2" opacity=".9" style="stroke-dasharray:3 9">
-  <use href="#r7" class="pulse"/><use href="#r10" class="pulse p2"/><use href="#r11" class="pulse p3"/><use href="#r14" class="pulse"/><use href="#r15" class="pulse p2"/><use href="#r17" class="pulse p3"/>
+  <use href="#r7" class="pulse"/><use href="#r10" class="pulse p2"/><use href="#r11" class="pulse p3"/><use href="#r14" class="pulse"/><use href="#r15" class="pulse p2"/>
 </g>
 
 <!-- CORE -->
@@ -112,14 +111,6 @@
   <text x="626" y="400" class="mono t">DIGITAL SAFE</text>
   <text x="626" y="417" class="mono s">VHDL · Xilinx Vivado</text>
   <circle cx="844" cy="372" r="3.5" fill="#9b7bff" class="blink"/>
-</g>
-
-<!-- DSP: band-pass (top center) -->
-<g>
-  <rect x="400" y="96" width="160" height="54" rx="4" fill="#16213a" stroke="#5fa8ff" stroke-width="1.2"/>
-  <text x="412" y="115" class="mono tag" style="fill:#5fa8ff">DSP</text>
-  <text x="412" y="133" class="mono" style="fill:#e9e4d4;font-size:11.5px;font-weight:700">BAND-PASS GUI</text>
-  <text x="412" y="145" class="mono" style="fill:#9aa3b5;font-size:9px">MATLAB</text>
 </g>
 
 <!-- SKILLS block (bottom center, SRAM-like) -->
