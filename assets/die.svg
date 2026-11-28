@@ -107,9 +107,9 @@
 <g>
   <rect x="610" y="356" width="250" height="100" rx="4" fill="#1c1636" stroke="#9b7bff" stroke-width="1.4"/>
   <rect x="770" y="404" width="76" height="40" fill="url(#sram)" opacity=".9"/>
-  <text x="626" y="378" class="mono tag" style="fill:#9b7bff">FPGA LOGIC</text>
+  <text x="626" y="378" class="mono tag" style="fill:#9b7bff">FPGA LOGIC · PUBLISHED</text>
   <text x="626" y="400" class="mono t">DIGITAL SAFE</text>
-  <text x="626" y="417" class="mono s">VHDL · Xilinx Vivado</text>
+  <text x="626" y="417" class="mono s">VHDL · Vivado · Artix-7</text>
   <circle cx="844" cy="372" r="3.5" fill="#9b7bff" class="blink"/>
 </g>
 

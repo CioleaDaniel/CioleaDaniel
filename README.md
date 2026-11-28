@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://cioleadaniel.github.io"><b>▶ Explore the interactive chip</b></a> ·
   <a href="https://github.com/CioleaDaniel/orcad-audio-amplifier">Audio Power Amp</a> ·
+  <a href="https://github.com/CioleaDaniel/digital-safe-fpga">Digital Safe (FPGA)</a> ·
   <a href="https://www.linkedin.com/in/daniel-madalin-ciolea-27413639a/">LinkedIn</a>
 </p>
 
@@ -62,7 +63,7 @@ Three-stage audio power amplifier designed in **OrCAD Capture** and verified in 
 |---|---|---|
 | ASTRA – Astronaut Health Monitoring System | ESP32, MAX30102, ICM-20948 | Hackathon prototype |
 | LDO Circuit Design | Cadence Virtuoso, CMOS | In progress |
-| Digital Safe | VHDL, Vivado | Academic project |
+| [Digital Safe](https://github.com/CioleaDaniel/digital-safe-fpga) | VHDL, Vivado, Artix-7 FPGA | ✅ Published |
 | [Audio Power Amplifier](https://github.com/CioleaDaniel/orcad-audio-amplifier) | OrCAD Capture, PSpice | ✅ Published |
 
 *Individual contributions, technical documentation and implementation details will be added to each project repository.*
